@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "project_guidance (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "project_guidance (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
