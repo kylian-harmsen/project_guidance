@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Page
+    x:Class="project_guidance.Pages.CreateUserPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <StackPanel Padding="20"
+                Spacing="12">
+
+        <TextBox x:Name="UsernameTextBox"
+                 Header="Username"/>
+
+        <TextBox x:Name="EmailTextBox"
+                 Header="Email"/>
+
+        <PasswordBox x:Name="PasswordBox"
+                     Header="Password"/>
+
+        <ComboBox x:Name="RoleComboBox"
+                  Header="Role"
+                  SelectedIndex="0">
+
+            <ComboBoxItem Content="User"/>
+            <ComboBoxItem Content="Admin"/>
+
+        </ComboBox>
+
+        <Button Content="Create User"
+                Click="CreateButton_Click"/>
+
+    </StackPanel>
+</Page>

@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Page
+    x:Class="project_guidance.Pages.HomePage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:pages="using:project_guidance.Pages">
+
+    <Grid>
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <SelectorBar x:ConnectionId='2' x:Name="contentSelectorBar"
+                     Grid.Row="0"
+                                                                           >
+
+            <SelectorBarItem x:ConnectionId='4' x:Name="overviewSelectorBarItem"
+                             Text="Overview"/>
+
+            <SelectorBarItem x:ConnectionId='5' x:Name="detailSelectorBarItem"
+                             Text="Details"/>
+
+            <SelectorBarItem x:ConnectionId='6' x:Name="usersSelectorBarItem"
+                             Text="Users"/>
+        </SelectorBar>
+
+        <Frame x:ConnectionId='3' x:Name="contentFrame"
+               Grid.Row="1"/>
+
+    </Grid>
+</Page>
+

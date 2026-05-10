@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Page
+    x:Class="project_guidance.Pages.UserOverviewPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <Grid Padding="20">
+
+        <StackPanel Spacing="10">
+
+            <Button Content="Create User"
+                    Click="CreateButton_Click"/>
+
+            <ListView x:Name="UserListView"
+                      IsItemClickEnabled="True"
+                      ItemClick="UserListView_ItemClick">
+
+                <ListView.ItemTemplate>
+                    <DataTemplate>
+
+                        <StackPanel Orientation="Horizontal"
+                                    Spacing="20"
+                                    Padding="8">
+
+                            <TextBlock Text="{Binding Username}"
+                                       Width="150"/>
+
+                            <TextBlock Text="{Binding Email}"
+                                       Width="220"/>
+
+                            <TextBlock Text="{Binding Role}"
+                                       Width="120"/>
+
+                        </StackPanel>
+
+                    </DataTemplate>
+                </ListView.ItemTemplate>
+
+            </ListView>
+
+        </StackPanel>
+
+    </Grid>
+</Page>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Page
+    x:Class="project_guidance.Pages.OverviewPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <Grid Padding="20">
+
+        <StackPanel Spacing="10">
+
+            <Button Content="Create Item"
+                    Click="CreateButton_Click"/>
+
+            <ListView x:Name="ItemListView"
+                      SelectionMode="Single"
+                      IsItemClickEnabled="True"
+                      ItemClick="ItemListView_ItemClick">
+
+                <ListView.ItemTemplate>
+                    <DataTemplate>
+
+                        <StackPanel Orientation="Horizontal"
+                                    Padding="8"
+                                    Spacing="10">
+
+                            <TextBlock Text="{Binding Name}"
+                                       Width="120"/>
+
+                            <TextBlock Text="{Binding Price}"
+                                       Width="120"/>
+
+                            <TextBlock Text="{Binding Quantity}"
+                                       Width="120"/>
+
+                        </StackPanel>
+
+                    </DataTemplate>
+                </ListView.ItemTemplate>
+
+            </ListView>
+
+        </StackPanel>
+
+    </Grid>
+</Page>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Page
+    x:Class="project_guidance.Pages.EditUserPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <StackPanel Padding="20"
+                Spacing="12">
+
+        <TextBox x:Name="UsernameTextBox"
+                 Header="Username"/>
+
+        <TextBox x:Name="EmailTextBox"
+                 Header="Email"/>
+
+        <PasswordBox x:Name="PasswordBox"
+                     Header="New Password"/>
+
+        <ComboBox x:Name="RoleComboBox"
+                  Header="Role">
+
+            <ComboBoxItem Content="User"/>
+            <ComboBoxItem Content="Admin"/>
+
+        </ComboBox>
+
+        <StackPanel Orientation="Horizontal"
+                    Spacing="10">
+
+            <Button Content="Update"
+                    Click="UpdateButton_Click"/>
+
+            <Button Content="Delete"
+                    Click="DeleteButton_Click"/>
+
+        </StackPanel>
+
+    </StackPanel>
+</Page>

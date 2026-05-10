@@ -1,0 +1,11 @@
+App.xbf
+MainWindow.xbf
+Pages\CreatePage.xbf
+Pages\CreateUserPage.xbf
+Pages\DetailPage.xbf
+Pages\EditPage.xbf
+Pages\EditUserPage.xaml.xbf
+Pages\HomePage.xbf
+Pages\LoginPage.xbf
+Pages\OverviewPage.xbf
+Pages\UserOverviewPage.xbf

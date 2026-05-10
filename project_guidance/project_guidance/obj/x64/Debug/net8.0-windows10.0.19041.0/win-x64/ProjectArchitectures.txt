@@ -1,0 +1,1 @@
+C:\C# map\project_guidance\project_guidance\project_guidance\project_guidance.csproj;x64
