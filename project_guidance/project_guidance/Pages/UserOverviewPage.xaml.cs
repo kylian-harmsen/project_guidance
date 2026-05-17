@@ -41,5 +41,7 @@ namespace project_guidance.Pages
 
             Frame.Navigate(typeof(EditUserPage), clickedUser.Id);
         }
+
+        
     }
 }

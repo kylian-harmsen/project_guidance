@@ -16,7 +16,10 @@
         <PasswordBox x:ConnectionId='4' x:Name="PasswordBox"
                      Header="Password"/>
 
-        <ComboBox x:ConnectionId='5' x:Name="RoleComboBox"
+        <DatePicker x:ConnectionId='5' x:Name="BirthdatePicker"
+            Header="Birthdate"/>
+
+        <ComboBox x:ConnectionId='6' x:Name="RoleComboBox"
                   Header="Role"
                   SelectedIndex="0">
 
@@ -25,7 +28,7 @@
 
         </ComboBox>
 
-        <Button x:ConnectionId='6' Content="Create User"
+        <Button x:ConnectionId='7' Content="Create User"
                                           />
 
     </StackPanel>

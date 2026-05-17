@@ -16,6 +16,9 @@
         <PasswordBox x:Name="PasswordBox"
                      Header="New Password"/>
 
+        <DatePicker x:Name="BirthdatePicker"
+            Header="Birthdate"/>
+        
         <ComboBox x:Name="RoleComboBox"
                   Header="Role">
 

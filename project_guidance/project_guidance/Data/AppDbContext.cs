@@ -34,6 +34,7 @@ namespace project_guidance.Data
                     Username = "admin",
                     Password = BCrypt.Net.BCrypt.HashPassword("admin"),
                     Email = "admin@example.com",
+                    Birthdate = new DateTime(2000, 1, 1),
                     Role = "Admin"
                 },
 
@@ -43,6 +44,7 @@ namespace project_guidance.Data
                     Username = "user1",
                     Password = BCrypt.Net.BCrypt.HashPassword("password1"),
                     Email = "user1@example.com",
+                    Birthdate = new DateTime(2000, 1, 1),
                     Role = "User"
                 },
 
@@ -52,6 +54,7 @@ namespace project_guidance.Data
                     Username = "user2",
                     Password = BCrypt.Net.BCrypt.HashPassword("password2"),
                     Email = "user2@example.com",
+                    Birthdate = new DateTime(2000, 1, 1),
                     Role = "User"
                 }
             );

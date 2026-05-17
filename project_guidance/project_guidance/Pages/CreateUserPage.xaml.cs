@@ -39,6 +39,7 @@ namespace project_guidance.Pages
                     Username = UsernameTextBox.Text,
                     Email = EmailTextBox.Text,
                     Password = BCrypt.Net.BCrypt.HashPassword(PasswordBox.Password),
+                    Birthdate = BirthdatePicker.Date.DateTime,
                     Role = ((ComboBoxItem)RoleComboBox.SelectedItem)
                         .Content.ToString()
                 };

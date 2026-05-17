@@ -46,6 +46,8 @@ namespace project_guidance.Pages
                     UsernameTextBox.Text = currentUser.Username;
                     EmailTextBox.Text = currentUser.Email;
 
+                    BirthdatePicker.Date = currentUser.Birthdate;
+
                     if (currentUser.Role == "Admin")
                     {
                         RoleComboBox.SelectedIndex = 1;

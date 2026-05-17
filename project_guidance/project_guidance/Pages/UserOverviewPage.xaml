@@ -19,17 +19,14 @@
                     <DataTemplate>
 
                         <StackPanel Orientation="Horizontal"
-                                    Spacing="20"
-                                    Padding="8">
+                            Spacing="20"
+                            Padding="8">
 
-                            <TextBlock Text="{Binding Username}"
-                                       Width="150"/>
-
-                            <TextBlock Text="{Binding Email}"
-                                       Width="220"/>
-
-                            <TextBlock Text="{Binding Role}"
-                                       Width="120"/>
+                            <TextBlock Text="{Binding Username}" Width="150"/>
+                            <TextBlock Text="{Binding Email}" Width="220"/>
+                            <TextBlock Text="{Binding BirthdateFormatted}"
+                                Width="150"/>
+                            <TextBlock Text="{Binding Role}" Width="120"/>
 
                         </StackPanel>
 
